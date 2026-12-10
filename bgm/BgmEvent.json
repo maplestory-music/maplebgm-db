@@ -343,6 +343,24 @@
     "youtube": "xP_5fvzevbE"
   },
   {
+    "description": "Happyville (Classic World)",
+    "filename": "Happyville",
+    "mark": "HappyVillage-CW",
+    "metadata": {
+      "albumArtist": "NECORD",
+      "artist": "ASTERIA",
+      "title": "Happyville (Classic World)",
+      "year": "2026"
+    },
+    "source": {
+      "client": "GMSC",
+      "date": "2026-12-09",
+      "structure": "BgmEvent",
+      "version": "0.03"
+    },
+    "youtube": "EgyRXOg--Fs"
+  },
+  {
     "description": "Maple Tourist Event: Henesys Cherry Blossom Festival",
     "filename": "henesys_remix",
     "mark": "Henesys",
