@@ -186,6 +186,24 @@
     "youtube": "JaoG3psmavI"
   },
   {
+    "description": "Mechanic's Frontline Fortress skill",
+    "filename": "FrontlineFortress",
+    "mark": "Edelstein",
+    "metadata": {
+      "albumArtist": "NECORD",
+      "artist": "ASTERIA",
+      "title": "Frontline Fortress",
+      "year": "2026"
+    },
+    "source": {
+      "client": "KMST",
+      "date": "2026-12-12",
+      "structure": "Bgm53",
+      "version": "1.2.209"
+    },
+    "youtube": "qwlfp2NfEmg"
+  },
+  {
     "description": "Cernium: Tomb of the Sword",
     "filename": "GraveyardOfSword",
     "mark": "Cernium",

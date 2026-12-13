@@ -360,6 +360,24 @@
     "youtube": "8gWWBx-D5Wk"
   },
   {
+    "description": "When Snow Falls on the Desert (MapleStory Selection)",
+    "filename": "When Snow Falls on the Desert",
+    "mark": "snow_Arcs",
+    "metadata": {
+      "albumArtist": "NECORD",
+      "artist": "ASTERIA",
+      "title": "When Snow Falls on the Desert",
+      "year": "2026"
+    },
+    "source": {
+      "client": "KMST",
+      "date": "2026-12-12",
+      "structure": "BgmEvent4",
+      "version": "1.2.209"
+    },
+    "youtube": "hUHpuLFfDj4"
+  },
+  {
     "description": "Lucid - Athena Pierce event boss",
     "filename": "WindAndFlower_TrialOfIllusion",
     "mark": "Eurel",

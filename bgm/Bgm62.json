@@ -108,6 +108,24 @@
     "youtube": "6CdZSy__5MQ"
   },
   {
+    "description": "Champion Rumble: Burning Dragon Island",
+    "filename": "Burning Dragon Island",
+    "mark": "championRaid",
+    "metadata": {
+      "albumArtist": "NECORD",
+      "artist": "ASTERIA",
+      "title": "Burning Dragon Island",
+      "year": "2026"
+    },
+    "source": {
+      "client": "KMST",
+      "date": "2026-12-12",
+      "structure": "Bgm62",
+      "version": "1.2.209"
+    },
+    "youtube": "z7J_6JntvD4"
+  },
+  {
     "description": "Visitors of the Argo storyline",
     "filename": "Cradle of Monsters",
     "mark": "Argo",
@@ -178,6 +196,42 @@
       "version": "1.2.204"
     },
     "youtube": "0rgMDKmszbM"
+  },
+  {
+    "description": "Hilde - Entrance",
+    "filename": "Gate of Eternal Snow",
+    "mark": "Hilde",
+    "metadata": {
+      "albumArtist": "NECORD",
+      "artist": "ASTERIA",
+      "title": "Gate of Eternal Snow",
+      "year": "2026"
+    },
+    "source": {
+      "client": "KMST",
+      "date": "2026-12-12",
+      "structure": "Bgm62",
+      "version": "1.2.209"
+    },
+    "youtube": "A4jOG-J-Ne0"
+  },
+  {
+    "description": "Hilde - Reward Map",
+    "filename": "Gate of the Thawing Snow",
+    "mark": "Hilde",
+    "metadata": {
+      "albumArtist": "NECORD",
+      "artist": "ASTERIA",
+      "title": "Gate of the Thawing Snow",
+      "year": "2026"
+    },
+    "source": {
+      "client": "KMST",
+      "date": "2026-12-12",
+      "structure": "Bgm62",
+      "version": "1.2.209"
+    },
+    "youtube": "RpbYHVDdrqg"
   },
   {
     "description": "Ultimapolis",
@@ -325,6 +379,42 @@
       "version": "1.2.205"
     },
     "youtube": "kSU13aIxfzA"
+  },
+  {
+    "description": "Hilde - Phase 2",
+    "filename": "Spire of Overscendence",
+    "mark": "Hilde",
+    "metadata": {
+      "albumArtist": "NECORD",
+      "artist": "ASTERIA",
+      "title": "Spire of Overscendence",
+      "year": "2026"
+    },
+    "source": {
+      "client": "KMST",
+      "date": "2026-12-12",
+      "structure": "Bgm62",
+      "version": "1.2.209"
+    },
+    "youtube": "IyGAV7gDwJ4"
+  },
+  {
+    "description": "Hilde - Phase 1",
+    "filename": "Spire of the Primordial",
+    "mark": "Hilde",
+    "metadata": {
+      "albumArtist": "NECORD",
+      "artist": "ASTERIA",
+      "title": "Spire of the Primordial",
+      "year": "2026"
+    },
+    "source": {
+      "client": "KMST",
+      "date": "2026-12-12",
+      "structure": "Bgm62",
+      "version": "1.2.209"
+    },
+    "youtube": "zwN2w5kZ2ts"
   },
   {
     "description": "Jupiter - Combination Form (Neutral)",
