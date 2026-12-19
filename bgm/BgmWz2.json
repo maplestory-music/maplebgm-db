@@ -1393,6 +1393,24 @@
     "youtube": "ZTwasFGhNuI"
   },
   {
+    "description": "Lynn's Awakening skill",
+    "filename": "Lyn_Awakening",
+    "mark": "ForestofEternity",
+    "metadata": {
+      "albumArtist": "NECORD",
+      "artist": "ASTERIA",
+      "title": "Awakening",
+      "year": "2026"
+    },
+    "source": {
+      "client": "MSEA",
+      "date": "2026-12-16",
+      "structure": "BgmWz2",
+      "version": "2.56"
+    },
+    "youtube": "t1Y5lSmlxvM"
+  },
+  {
     "description": "Maple Explorer event",
     "filename": "MapleExplorer",
     "mark": "MExplorer",
