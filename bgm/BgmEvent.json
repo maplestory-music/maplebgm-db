@@ -54,6 +54,60 @@
     "youtube": "mpQ-J_mu4iw"
   },
   {
+    "description": "El Nath: Abyss Mine Party Quest - Boss",
+    "filename": "AbyssMineBoss",
+    "mark": "AbyssMine",
+    "metadata": {
+      "albumArtist": "NECORD",
+      "artist": "ASTERIA",
+      "title": "Abyss Mine Boss",
+      "year": "2026"
+    },
+    "source": {
+      "client": "CMSC",
+      "date": "2026-12-17",
+      "structure": "BgmEvent",
+      "version": "3.0.1"
+    },
+    "youtube": "XXBB6QxNVhs"
+  },
+  {
+    "description": "El Nath: Abyss Mine Party Quest - Entrance",
+    "filename": "AbyssMineEnter",
+    "mark": "AbyssMine",
+    "metadata": {
+      "albumArtist": "NECORD",
+      "artist": "ASTERIA",
+      "title": "Abyss Mine Enter",
+      "year": "2026"
+    },
+    "source": {
+      "client": "CMSC",
+      "date": "2026-12-17",
+      "structure": "BgmEvent",
+      "version": "3.0.1"
+    },
+    "youtube": "pDjhaICTPZw"
+  },
+  {
+    "description": "El Nath: Abyss Mine Party Quest - Field",
+    "filename": "AbyssMineField",
+    "mark": "AbyssMine",
+    "metadata": {
+      "albumArtist": "NECORD",
+      "artist": "ASTERIA",
+      "title": "Abyss Mine Field",
+      "year": "2026"
+    },
+    "source": {
+      "client": "CMSC",
+      "date": "2026-12-17",
+      "structure": "BgmEvent",
+      "version": "3.0.1"
+    },
+    "youtube": "9w86Ue7bkMk"
+  },
+  {
     "description": "Aquarium Chair effect",
     "filename": "Aquarium_Lofi",
     "mark": "3018789",
@@ -450,6 +504,24 @@
       "version": "1.2.050"
     },
     "youtube": "mc9qDVpsybE"
+  },
+  {
+    "description": "2027 Lunar New Year",
+    "filename": "LNY2027Hub",
+    "mark": "LNY27",
+    "metadata": {
+      "albumArtist": "NECORD",
+      "artist": "ASTERIA",
+      "title": "Lunar New Year 2027",
+      "year": "2026"
+    },
+    "source": {
+      "client": "CMSC",
+      "date": "2026-12-17",
+      "structure": "BgmEvent",
+      "version": "3.0.1"
+    },
+    "youtube": "w2TfYzPAUJA"
   },
   {
     "description": "14th anniversary: Planet Vita",
